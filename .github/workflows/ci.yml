@@ -46,3 +46,4 @@ jobs:
         with:
           name: operator-win-x64
           path: dist/*.zip
+          retention-days: 7
